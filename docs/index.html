@@ -22,7 +22,8 @@
 <main>
 
 <section class="hero">
-  <div class="hero-img" role="img" aria-label="A silver wagon at night, tail lights on"></div>
+  <video class="hero-vid" autoplay muted loop playsinline preload="auto" poster="media/promo/hero.jpg" aria-hidden="true"><source src="media/promo/hero.mp4" type="video/mp4"></video>
+  <div class="hero-shade"></div>
   <div class="wrap hero-in">
     <p class="tag">free · windows · early access · 0.7.8</p>
     <h1>SHITBOX <span>RALLY</span></h1>
@@ -37,13 +38,11 @@
 </section>
 
 <section class="wrap band">
-  <figure class="clip big"><a href="media/clips/night_side_2.mp4"><img loading="lazy" src="media/clips/night_side_2.gif" alt="a wagon side-on on a night forest road, yellow headlights out front"></a></figure>
+  <div class="reel"><video controls playsinline preload="none" poster="media/promo/reel.jpg"><source src="media/promo/reel.mp4" type="video/mp4"></video></div>
 </section>
 
 <section class="wrap band">
-  <div class="grid2">
-    <figure class="clip big"><a href="media/clips/intro.mp4"><img loading="lazy" src="media/clips/intro.gif" alt="the pre-race intro: the camera runs down the field at dusk with each driver's card"></a></figure><figure class="clip big"><a href="media/clips/glare.mp4"><img loading="lazy" src="media/clips/glare.gif" alt="a wagon coming round a night bend with its headlights flaring"></a></figure>
-  </div>
+  <div class="tiles"><a class="tile" href="media/promo/clip1.mp4" aria-label="a Mitsubishi and a muscle car on a snowy pass at dusk (video with sound)"><video muted loop playsinline preload="none" poster="media/promo/clip1.jpg" data-lazy="media/promo/clip1_loop.mp4"></video></a><a class="tile" href="media/promo/clip2.mp4" aria-label="a red sedan off the ground on a forest road (video with sound)"><video muted loop playsinline preload="none" poster="media/promo/clip2.jpg" data-lazy="media/promo/clip2_loop.mp4"></video></a><a class="tile" href="media/promo/clip3.mp4" aria-label="headlights coming through a night forest (video with sound)"><video muted loop playsinline preload="none" poster="media/promo/clip3.jpg" data-lazy="media/promo/clip3_loop.mp4"></video></a><a class="tile" href="media/promo/clip4.mp4" aria-label="side-on with an old coupe on packed snow (video with sound)"><video muted loop playsinline preload="none" poster="media/promo/clip4.jpg" data-lazy="media/promo/clip4_loop.mp4"></video></a><a class="tile" href="media/promo/clip5.mp4" aria-label="two hatchbacks door to door on a dusk forest road (video with sound)"><video muted loop playsinline preload="none" poster="media/promo/clip5.jpg" data-lazy="media/promo/clip5_loop.mp4"></video></a><a class="tile" href="media/promo/clip6.mp4" aria-label="a red sedan sliding round a forest bend at dusk (video with sound)"><video muted loop playsinline preload="none" poster="media/promo/clip6.jpg" data-lazy="media/promo/clip6_loop.mp4"></video></a></div>
 </section>
 
 <section class="wrap band">
@@ -84,7 +83,7 @@
       <p>street-tuned cars with names, attitudes and things to say on the radio. a duo you race at once, a real guy in his real car, and a ??? nobody has seen yet. you can drive their cars too.</p>
       <a class="btn ghost" href="cars.html#bosses">meet them</a>
     </div>
-    <img class="shot" loading="lazy" src="media/clips/battle.gif" alt="an in-car night battle against a rival pickup, the gap bar draining">
+    <img class="shot" loading="lazy" src="media/promo/still1.jpg" alt="a red muscle car and a blue sedan on a snowy pass at dusk">
   </div>
 </section>
 
@@ -104,9 +103,6 @@
   <span>© 2026 fish market software. this repo only hosts the game's builds, please don't re-upload the files.</span>
   <span><a href="https://github.com/ArthurJClack/shitboxrally-releases">github</a> · <a href="https://github.com/ArthurJClack/shitboxrally-releases/releases">all releases</a> · <a href="card.html">share card</a></span>
 </div></footer>
-<script>
-document.querySelectorAll('video[data-lazy]').forEach(v=>{
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){v.src=v.dataset.lazy;v.removeAttribute('data-lazy');io.disconnect()}}));io.observe(v)});
-</script>
+<script src="promo.js"></script>
 </body>
 </html>
