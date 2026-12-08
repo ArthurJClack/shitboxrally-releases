@@ -7,9 +7,7 @@
 A rally game about flogging cheap '90s shitboxes down procedurally generated back roads,
 with a PS1/PS2 look and a physics sim that cares way too much.
 
-<a href="docs/media/clips/night_side_2.mp4"><img src="docs/media/clips/night_side_2.gif" alt="A wagon side-on on a night forest road, yellow headlights out front" width="720"></a>
-
-<a href="docs/media/clips/intro.mp4"><img src="docs/media/clips/intro.gif" alt="The pre-race intro: the camera runs down the field at dusk with each driver's card" width="49%"></a> <a href="docs/media/clips/glare.mp4"><img src="docs/media/clips/glare.gif" alt="A wagon coming round a night bend with its headlights flaring" width="49%"></a>
+<a href="docs/media/promo/reel.mp4"><img src="docs/media/promo/readme.gif" alt="Old cars at dusk: a snowy pass, a red sedan in the air, headlights in a night forest" width="720"></a>
 
 [**Download the latest version**](https://github.com/ArthurJClack/shitboxrally-releases/releases/latest) ·
 [All releases](https://github.com/ArthurJClack/shitboxrally-releases/releases) ·
@@ -23,8 +21,9 @@ with a PS1/PS2 look and a physics sim that cares way too much.
 
 <div align="center">
 
-<a href="docs/media/clips/battle.mp4"><img src="docs/media/clips/battle.gif" alt="An in-car night battle against a rival pickup, the gap bar draining" width="49%"></a> <a href="docs/media/clips/results.mp4"><img src="docs/media/clips/results.gif" alt="The results screen with the replay of your run looping behind it" width="49%"></a>
-<a href="docs/media/clips/wheel.mp4"><img src="docs/media/clips/wheel.gif" alt="Close-up of a wheel: the tire squashing and the suspension working over the road" width="49%"></a> <a href="docs/media/clips/fog_beams.mp4"><img src="docs/media/clips/fog_beams.gif" alt="Headlight beams cutting through the fog on a night road" width="49%"></a>
+<a href="docs/media/promo/clip1.mp4"><img src="docs/media/promo/clip1.jpg" alt="A Mitsubishi and a muscle car on a snowy pass at dusk" width="49%"></a> <a href="docs/media/promo/clip2.mp4"><img src="docs/media/promo/clip2.jpg" alt="A red sedan off the ground on a forest road" width="49%"></a>
+<a href="docs/media/promo/clip3.mp4"><img src="docs/media/promo/clip3.jpg" alt="Headlights coming at you through a night forest" width="49%"></a> <a href="docs/media/promo/clip4.mp4"><img src="docs/media/promo/clip4.jpg" alt="Side-on with an old coupe on packed snow" width="49%"></a>
+<a href="docs/media/promo/clip5.mp4"><img src="docs/media/promo/clip5.jpg" alt="Two hatchbacks door to door on a dusk forest road" width="49%"></a> <a href="docs/media/promo/clip6.mp4"><img src="docs/media/promo/clip6.jpg" alt="A red sedan sliding round a forest bend at dusk" width="49%"></a>
 
 **Garage computer**
 
@@ -57,7 +56,7 @@ It looks like a game you rented in 2001 and it drives like a sim.
 - **Weather** - rain with real puddle splashes, wet stages that dry out as the field goes through,
   snow, fog, night.
 
-<img src="docs/media/gravel-stage.png" alt="Screenshot slot: a car sliding through a gravel stage" width="49%"> <img src="docs/media/rain.png" alt="Screenshot slot: rain and puddles on a stage" width="49%">
+<img src="docs/media/promo/still1.jpg" alt="Two cars on a snowy mountain pass at dusk" width="49%"> <img src="docs/media/promo/still6.jpg" alt="A blue sedan on packed snow under the mountains" width="49%">
 
 ### Driving
 - **Heavy physics sim** - raycast suspension, a proper tire model, real drivetrains and limited-slip
@@ -72,7 +71,7 @@ It looks like a game you rented in 2001 and it drives like a sim.
 - **Night driving** - halogens and HIDs that warm up like the real thing, fog lamps, and a lot of
   darkness.
 
-<img src="docs/media/cockpit.png" alt="Screenshot slot: cockpit view" width="49%"> <img src="docs/media/psx-look.png" alt="Screenshot slot: the PS1/PS2 look" width="49%">
+<img src="docs/media/promo/still3.jpg" alt="An old coupe side-on under a low moon" width="49%"> <img src="docs/media/promo/still4.jpg" alt="A red sedan with its tail lights on, another car alongside" width="49%">
 
 ### Multiplayer
 - **Online with friends** - Steam lobbies, or join by IP / LAN. Rolling starts, shared stages,
@@ -83,7 +82,7 @@ It looks like a game you rented in 2001 and it drives like a sim.
   coming out of your car.
 - Bring any car from your garage - your friends see your build.
 
-<img src="docs/media/multiplayer.png" alt="Screenshot slot: an online race" width="49%"> <img src="docs/media/garage.png" alt="Screenshot slot: the garage" width="49%">
+<img src="docs/media/promo/still2.jpg" alt="Two hatchbacks on a dusk forest road" width="49%"> <img src="docs/media/promo/still5.jpg" alt="Two hatchbacks side by side at dusk" width="49%">
 
 ### Garage
 - A pile of cheap old cars, each with its own steering ratio, lock and quirks.
