@@ -11,7 +11,7 @@ with a PS1/PS2 look and a physics sim that cares way too much.
 
 [**Download the latest version**](https://github.com/ArthurJClack/shitboxrally-releases/releases/latest) ·
 [All releases](https://github.com/ArthurJClack/shitboxrally-releases/releases) ·
-[Website](https://arthurjclack.github.io)
+[Website](https://arthurjclack.github.io/shitboxrally-releases/)
 
 </div>
 
@@ -133,7 +133,7 @@ Every release has its notes on the [releases page](https://github.com/ArthurJCla
 
 ## Links
 
-- Website: [arthurjclack.github.io](https://arthurjclack.github.io)
+- Website: [arthurjclack.github.io/shitboxrally-releases](https://arthurjclack.github.io/shitboxrally-releases/)
 - Bugs and ideas: **Settings → Stats & feedback** in the game
 
 ---
