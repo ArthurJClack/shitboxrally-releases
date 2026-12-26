@@ -7,7 +7,7 @@
 A rally game about flogging cheap '90s shitboxes down procedurally generated back roads,
 with a PS1/PS2 look and a physics sim that cares way too much.
 
-<a href="docs/media/promo/reel.mp4"><img src="docs/media/promo/readme.gif" alt="A silver rally wagon sliding across gravel, snow, mud and tarmac at dusk" width="720"></a>
+<a href="docs/media/promo/reel.mp4"><img src="docs/media/promo/readme.gif" alt="A silver wagon sliding across snow, mud, gravel and tarmac at dusk" width="720"></a>
 
 [**Download the latest version**](https://github.com/ArthurJClack/shitboxrally-releases/releases/latest) ·
 [All releases](https://github.com/ArthurJClack/shitboxrally-releases/releases) ·
@@ -21,9 +21,9 @@ with a PS1/PS2 look and a physics sim that cares way too much.
 
 <div align="center">
 
-<a href="docs/media/promo/clip1.mp4"><img src="docs/media/promo/clip1.jpg" alt="A silver rally wagon sliding sideways through a snowy bend at dusk" width="49%"></a> <a href="docs/media/promo/clip2.mp4"><img src="docs/media/promo/clip2.jpg" alt="A silver rally wagon side-on on a forest road at dusk" width="49%"></a>
-<a href="docs/media/promo/clip3.mp4"><img src="docs/media/promo/clip3.jpg" alt="Low under the back of the wagon, the suspension working over snow" width="49%"></a> <a href="docs/media/promo/clip4.mp4"><img src="docs/media/promo/clip4.jpg" alt="The silver wagon sliding through farm mud" width="49%"></a>
-<a href="docs/media/promo/clip5.mp4"><img src="docs/media/promo/clip5.jpg" alt="The wagon on a coastal tarmac road past a guardrail" width="49%"></a> <a href="docs/media/promo/clip6.mp4"><img src="docs/media/promo/clip6.jpg" alt="A red rival sports car side-on on a forest road at dusk" width="49%"></a>
+<a href="docs/media/promo/clip1.mp4"><img src="docs/media/promo/clip1.jpg" alt="The silver wagon sliding sideways through a snowy bend at dusk" width="49%"></a> <a href="docs/media/promo/clip2.mp4"><img src="docs/media/promo/clip2.jpg" alt="The silver wagon on a forest road at dusk" width="49%"></a>
+<a href="docs/media/promo/clip3.mp4"><img src="docs/media/promo/clip3.jpg" alt="Low under the back of the wagon, the suspension working mid-slide on snow" width="49%"></a> <a href="docs/media/promo/clip4.mp4"><img src="docs/media/promo/clip4.jpg" alt="The silver wagon sliding through farm mud" width="49%"></a>
+<a href="docs/media/promo/clip5.mp4"><img src="docs/media/promo/clip5.jpg" alt="The wagon on a mountain tarmac road past a fence" width="49%"></a> <a href="docs/media/promo/clip6.mp4"><img src="docs/media/promo/clip6.jpg" alt="Low under the back of the wagon at speed on a forest road" width="49%"></a>
 
 **Garage computer**
 
@@ -56,7 +56,7 @@ It looks like a game you rented in 2001 and it drives like a sim.
 - **Weather** - rain with real puddle splashes, wet stages that dry out as the field goes through,
   snow, fog, night.
 
-<img src="docs/media/promo/still1.jpg" alt="The silver wagon front three-quarter on a forest road at dusk" width="49%"> <img src="docs/media/promo/still6.jpg" alt="The wagon side-on in the mud at dusk" width="49%">
+<img src="docs/media/promo/still1.jpg" alt="The silver wagon front three-quarter on a tarmac road at dusk" width="49%"> <img src="docs/media/promo/still6.jpg" alt="The wagon side-on on a farm track at dusk" width="49%">
 
 ### Driving
 - **Heavy physics sim** - raycast suspension, a proper tire model, real drivetrains and limited-slip
@@ -71,7 +71,7 @@ It looks like a game you rented in 2001 and it drives like a sim.
 - **Night driving** - halogens and HIDs that warm up like the real thing, fog lamps, and a lot of
   darkness.
 
-<img src="docs/media/promo/still3.jpg" alt="The wagon front three-quarter on a snowy pass" width="49%"> <img src="docs/media/promo/still4.jpg" alt="The wagon from behind in the forest at dusk" width="49%">
+<img src="docs/media/promo/still3.jpg" alt="The wagon front three-quarter on a snowy pass" width="49%"> <img src="docs/media/promo/still4.jpg" alt="The wagon from behind on a forest road at dusk" width="49%">
 
 ### Multiplayer
 - **Online with friends** - Steam lobbies, or join by IP / LAN. Rolling starts, shared stages,
@@ -82,7 +82,7 @@ It looks like a game you rented in 2001 and it drives like a sim.
   coming out of your car.
 - Bring any car from your garage - your friends see your build.
 
-<img src="docs/media/promo/still2.jpg" alt="The wagon from behind, tail lights on, on a snowy pass" width="49%"> <img src="docs/media/promo/still5.jpg" alt="The wagon sideways on snow, spray off the rear tires" width="49%">
+<img src="docs/media/promo/still2.jpg" alt="The wagon from behind, tail lights on, on a snowy pass" width="49%"> <img src="docs/media/promo/still5.jpg" alt="The wagon sliding on snow" width="49%">
 
 ### Garage
 - A pile of cheap old cars, each with its own steering ratio, lock and quirks.
