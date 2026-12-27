@@ -70,6 +70,8 @@ body {
 	display: none;
 }
 
+#status-splash, #status-progress { visibility: hidden; }
+
 #status-progress {
 	bottom: 10%;
 	width: 50%;
@@ -89,6 +91,41 @@ body {
 	text-align: center;
 	z-index: 1;
 }
+
+/* Shitbox Rally browser demo: one loading panel for the download, the engine start and every
+   stage load (src/demo/web_loading.gd drives it from the game). Everything that moves here is a
+   transform / opacity animation, which the browser runs on its compositor: it keeps moving while
+   the game's one thread is busy building a stage or compiling shaders. */
+#sbr-load {
+	position: absolute; left: 0; right: 0; top: 0; bottom: 0; z-index: 5;
+	pointer-events: none; opacity: 1; transition: opacity 0.35s ease-out;
+	font-family: 'Open Sans', 'Noto Sans', 'Segoe UI', Arial, sans-serif; color: #f0ecde;
+}
+#sbr-load.full { background-color: #182852;
+	background-image: linear-gradient(rgba(240,236,222,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(240,236,222,0.07) 1px, transparent 1px);
+	background-size: 48px 48px; }
+#sbr-load.gone { opacity: 0; }
+#sbr-load .title { position: absolute; left: 56px; top: 44px; font-size: 56px; font-weight: 700; color: #ff7800; letter-spacing: 1px; }
+#sbr-load .sub { position: absolute; left: 60px; top: 116px; font-size: 18px; opacity: 0.7; }
+#sbr-load .box { position: absolute; left: 56px; right: 56px; bottom: 44px; }
+#sbr-load .status { font-size: 34px; font-weight: 700; color: #ff7800; margin-bottom: 10px; }
+#sbr-load .bar { position: relative; width: min(560px, 100%); height: 14px; border: 2px solid #f0ecde;
+	background: rgba(240,236,222,0.12); overflow: hidden; margin-bottom: 12px; }
+#sbr-load .fill { position: absolute; left: 3px; top: 3px; bottom: 3px; right: 3px; background: #ff7800;
+	transform-origin: 0 50%; transform: scaleX(0); transition: transform 0.9s cubic-bezier(.2,.7,.3,1); will-change: transform; }
+#sbr-load .shine { position: absolute; top: 0; bottom: 0; width: 22%; left: 0;
+	background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+	animation: sbr-shine 1.15s linear infinite; will-change: transform; }
+@keyframes sbr-shine { from { transform: translateX(-120%); } to { transform: translateX(560%); } }
+#sbr-load .wheel { position: absolute; right: 64px; bottom: 50px; width: 56px; height: 56px; border-radius: 50%;
+	border: 9px solid #1b1b1f; box-shadow: 0 0 0 2px #f0ecde inset; background:
+	conic-gradient(#c8a64a 0 12%, #2a2a30 0 25%, #c8a64a 0 37%, #2a2a30 0 50%, #c8a64a 0 62%, #2a2a30 0 75%, #c8a64a 0 87%, #2a2a30 0);
+	animation: sbr-spin 0.7s linear infinite; will-change: transform; }
+@keyframes sbr-spin { to { transform: rotate(360deg); } }
+#sbr-load .head { font-size: 16px; opacity: 0.7; margin-bottom: 4px; }
+#sbr-load .head.hot { color: #ff7800; opacity: 1; }
+#sbr-load .tip { font-size: 22px; max-width: 900px; }
+@media (max-width: 800px) { #sbr-load .title { font-size: 36px; } #sbr-load .status { font-size: 24px; } #sbr-load .tip { font-size: 16px; } }
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
@@ -103,6 +140,18 @@ body {
 			Your browser does not support JavaScript.
 		</noscript>
 
+
+		<div id="sbr-load" class="full">
+			<div class="title">SHITBOX RALLY</div>
+			<div class="sub">browser demo</div>
+			<div class="box">
+				<div class="status">DOWNLOADING… 0%</div>
+				<div class="bar"><div class="fill"></div><div class="shine"></div></div>
+				<div class="head">FIRST TIME?</div>
+				<div class="tip">About 65 MB the first time; after that it loads from your browser's cache.</div>
+			</div>
+			<div class="wheel"></div>
+		</div>
 		<div id="status">
 			<img id="status-splash" class="show-image--false fullsize--true use-filter--true" src="index.png" alt="">
 			<progress id="status-progress"></progress>
@@ -111,7 +160,39 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":79487268,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+
+// The loading panel (#sbr-load): the page's own download, then whatever the game says
+// (src/demo/web_loading.gd: sbrLoad.show / set / hide).
+window.sbrLoad = (function () {
+	const el = document.getElementById('sbr-load');
+	const q = (c) => el.querySelector(c);
+	let hideTimer = 0;
+	return {
+		show(full, head, tip, hot) {
+			clearTimeout(hideTimer);
+			el.style.display = '';
+			el.classList.toggle('full', !!full);
+			q('.title').style.display = full ? '' : 'none';
+			q('.sub').style.display = full ? '' : 'none';
+			q('.fill').style.transition = 'none';
+			q('.fill').style.transform = 'scaleX(0)';
+			void q('.fill').offsetWidth;
+			q('.fill').style.transition = '';
+			if (head !== undefined) { q('.head').textContent = head; q('.head').classList.toggle('hot', !!hot); }
+			if (tip !== undefined) { q('.tip').textContent = tip; }
+			el.classList.remove('gone');
+		},
+		set(frac, status) {
+			q('.fill').style.transform = 'scaleX(' + Math.max(0, Math.min(1, frac)) + ')';
+			if (status !== undefined) { q('.status').textContent = status; }
+		},
+		hide() {
+			el.classList.add('gone');
+			hideTimer = setTimeout(() => { el.style.display = 'none'; }, 400);
+		},
+	};
+}());
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":67316588,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
@@ -204,6 +285,7 @@ const engine = new Engine(GODOT_CONFIG);
 				if (current > 0 && total > 0) {
 					statusProgress.value = current;
 					statusProgress.max = total;
+					sbrLoad.set(0.9 * current / total, 'DOWNLOADING… ' + Math.floor(100 * current / total) + '%');
 				} else {
 					statusProgress.removeAttribute('value');
 					statusProgress.removeAttribute('max');
@@ -211,6 +293,7 @@ const engine = new Engine(GODOT_CONFIG);
 			},
 		}).then(() => {
 			setStatusMode('hidden');
+			sbrLoad.set(0.95, 'STARTING…');
 		}, displayFailureNotice);
 	}
 }());
