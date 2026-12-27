@@ -21,9 +21,9 @@ with a PS1/PS2 look and a physics sim that cares way too much.
 
 <div align="center">
 
-<a href="docs/media/promo/clip1.mp4"><img src="docs/media/promo/clip1.jpg" alt="The silver wagon sliding sideways through a snowy bend at dusk" width="49%"></a> <a href="docs/media/promo/clip2.mp4"><img src="docs/media/promo/clip2.jpg" alt="The silver wagon on a forest road at dusk" width="49%"></a>
-<a href="docs/media/promo/clip3.mp4"><img src="docs/media/promo/clip3.jpg" alt="Low under the back of the wagon, the suspension working mid-slide on snow" width="49%"></a> <a href="docs/media/promo/clip4.mp4"><img src="docs/media/promo/clip4.jpg" alt="The silver wagon sliding through farm mud" width="49%"></a>
-<a href="docs/media/promo/clip5.mp4"><img src="docs/media/promo/clip5.jpg" alt="The wagon on a mountain tarmac road past a fence" width="49%"></a> <a href="docs/media/promo/clip6.mp4"><img src="docs/media/promo/clip6.jpg" alt="Low under the back of the wagon at speed on a forest road" width="49%"></a>
+<a href="docs/media/promo/clip1.mp4"><img src="docs/media/promo/clip1.jpg" alt="The silver wagon sliding sideways through a snowy bend at dusk" width="49%"></a> <a href="docs/media/promo/clip2.mp4"><img src="docs/media/promo/clip2.jpg" alt="From the driver's seat, gauges lit, sliding through a snowy bend" width="49%"></a>
+<a href="docs/media/promo/clip3.mp4"><img src="docs/media/promo/clip3.jpg" alt="Low under the back of the wagon, the suspension working mid-slide on snow" width="49%"></a> <a href="docs/media/promo/clip4.mp4"><img src="docs/media/promo/clip4.jpg" alt="The see-through drivetrain: engine, gearbox, shafts and suspension moving live" width="49%"></a>
+<a href="docs/media/promo/clip5.mp4"><img src="docs/media/promo/clip5.jpg" alt="A race.net battle, chasing a rival door to door with the battle bars on screen" width="49%"></a> <a href="docs/media/promo/clip6.mp4"><img src="docs/media/promo/clip6.jpg" alt="The silver wagon sliding through farm mud" width="49%"></a>
 
 **Garage computer**
 
@@ -56,7 +56,7 @@ It looks like a game you rented in 2001 and it drives like a sim.
 - **Weather** - rain with real puddle splashes, wet stages that dry out as the field goes through,
   snow, fog, night.
 
-<img src="docs/media/promo/still1.jpg" alt="The silver wagon front three-quarter on a tarmac road at dusk" width="49%"> <img src="docs/media/promo/still6.jpg" alt="The wagon side-on on a farm track at dusk" width="49%">
+<img src="docs/media/promo/still1.jpg" alt="The silver wagon front three-quarter on a tarmac road at dusk" width="49%"> <img src="docs/media/promo/still6.jpg" alt="The see-through drivetrain of the wagon" width="49%">
 
 ### Driving
 - **Heavy physics sim** - raycast suspension, a proper tire model, real drivetrains and limited-slip
